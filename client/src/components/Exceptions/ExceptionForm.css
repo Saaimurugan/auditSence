@@ -1,0 +1,50 @@
+.exception-form-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.exception-form {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+}
+
+.exception-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.exception-form textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+.exception-form small {
+  display: block;
+  margin-top: 4px;
+  color: #999;
+  font-size: 12px;
+}
+
+.risk-select {
+  font-weight: 600;
+}
+
+.risk-select option[value="1"] {
+  color: #f44336;
+}
+
+.risk-select option[value="2"] {
+  color: #ff9800;
+}
+
+.risk-select option[value="3"] {
+  color: #4caf50;
+}

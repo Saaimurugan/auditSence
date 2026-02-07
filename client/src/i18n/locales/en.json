@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "Audit Sense",
+    "subtitle": "Admin & Exception Management"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "userId": "User ID",
+    "password": "Password",
+    "username": "Username",
+    "email": "Email",
+    "loginButton": "Sign In",
+    "firstLogin": "First Login - Update Credentials",
+    "newUserId": "New User ID",
+    "newUsername": "New Username",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "updateCredentials": "Update Credentials",
+    "selectAdmin": "Set as Admin"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "organisations": "Organisations",
+    "users": "Users",
+    "exceptions": "Exceptions",
+    "masters": "Masters",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "assigned": "Exceptions Assigned",
+    "inProcess": "In Process",
+    "closedByAuditee": "Closed by Auditee",
+    "closedByAuditor": "Closed by Auditor"
+  },
+  "organisation": {
+    "title": "Organisation Management",
+    "create": "Create Organisation",
+    "orgCode": "Organisation Code",
+    "shortName": "Short Name",
+    "fullName": "Full Name",
+    "country": "Country",
+    "state": "State",
+    "city": "City",
+    "currency": "Transaction Currency",
+    "reportingCurrency": "Reporting Currency",
+    "primaryLanguage": "Primary Language",
+    "secondaryLanguage": "Secondary Language",
+    "financialYear": "Financial Year",
+    "workingDays": "Working Days",
+    "structureLevels": "Structure Levels"
+  },
+  "exception": {
+    "title": "Exception Management",
+    "create": "Create Exception",
+    "exceptionId": "Exception ID",
+    "status": "Status",
+    "classification": "Classification",
+    "riskLevel": "Risk Level",
+    "assignedTo": "Assigned To",
+    "dueDate": "Response Due Date",
+    "notes": "Auditor Notes",
+    "data": "Exception Data",
+    "manual": "Manual Exception",
+    "auto": "Auto Exception"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "success": "Success",
+    "error": "Error",
+    "confirm": "Confirm",
+    "active": "Active",
+    "inactive": "Inactive",
+    "language": "Language"
+  }
+}

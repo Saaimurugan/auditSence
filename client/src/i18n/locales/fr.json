@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "Audit Sense",
+    "subtitle": "Gestion des Administrateurs et Exceptions"
+  },
+  "auth": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "userId": "ID Utilisateur",
+    "password": "Mot de passe",
+    "username": "Nom d'utilisateur",
+    "email": "Email",
+    "loginButton": "Se connecter",
+    "firstLogin": "Première connexion - Mettre à jour les identifiants",
+    "newUserId": "Nouvel ID utilisateur",
+    "newUsername": "Nouveau nom d'utilisateur",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "updateCredentials": "Mettre à jour les identifiants",
+    "selectAdmin": "Définir comme administrateur"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "organisations": "Organisations",
+    "users": "Utilisateurs",
+    "exceptions": "Exceptions",
+    "masters": "Données de base",
+    "settings": "Paramètres"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "assigned": "Exceptions assignées",
+    "inProcess": "En cours",
+    "closedByAuditee": "Fermé par l'audité",
+    "closedByAuditor": "Fermé par l'auditeur"
+  },
+  "organisation": {
+    "title": "Gestion des organisations",
+    "create": "Créer une organisation",
+    "orgCode": "Code organisation",
+    "shortName": "Nom court",
+    "fullName": "Nom complet",
+    "country": "Pays",
+    "state": "État",
+    "city": "Ville",
+    "currency": "Devise de transaction",
+    "reportingCurrency": "Devise de rapport",
+    "primaryLanguage": "Langue principale",
+    "secondaryLanguage": "Langue secondaire",
+    "financialYear": "Année fiscale",
+    "workingDays": "Jours ouvrables",
+    "structureLevels": "Niveaux de structure"
+  },
+  "exception": {
+    "title": "Gestion des exceptions",
+    "create": "Créer une exception",
+    "exceptionId": "ID Exception",
+    "status": "Statut",
+    "classification": "Classification",
+    "riskLevel": "Niveau de risque",
+    "assignedTo": "Assigné à",
+    "dueDate": "Date d'échéance",
+    "notes": "Notes de l'auditeur",
+    "data": "Données d'exception",
+    "manual": "Exception manuelle",
+    "auto": "Exception automatique"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "view": "Voir",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "loading": "Chargement...",
+    "noData": "Aucune donnée disponible",
+    "success": "Succès",
+    "error": "Erreur",
+    "confirm": "Confirmer",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "language": "Langue"
+  }
+}

@@ -1,0 +1,102 @@
+.organisation-list {
+  padding: 24px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  color: #333;
+  font-size: 28px;
+  margin: 0;
+}
+
+.org-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.org-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.org-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.org-card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.org-card-header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  background: white;
+  padding: 8px;
+}
+
+.org-card-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.org-card-body {
+  padding: 20px;
+}
+
+.org-card-body p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.org-card-body strong {
+  color: #333;
+}
+
+.org-card-actions {
+  padding: 16px 20px;
+  background: #f5f5f5;
+  display: flex;
+  gap: 12px;
+}
+
+.org-card-actions button {
+  flex: 1;
+}
+
+.no-data {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-data p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+}

@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "أوديت سينس",
+    "subtitle": "إدارة الاستثناءات والمسؤولين"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "userId": "معرف المستخدم",
+    "password": "كلمة المرور",
+    "username": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "loginButton": "دخول",
+    "firstLogin": "تسجيل الدخول الأول - تحديث بيانات الاعتماد",
+    "newUserId": "معرف المستخدم الجديد",
+    "newUsername": "اسم المستخدم الجديد",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "updateCredentials": "تحديث بيانات الاعتماد",
+    "selectAdmin": "تعيين كمسؤول"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "organisations": "المنظمات",
+    "users": "المستخدمون",
+    "exceptions": "الاستثناءات",
+    "masters": "البيانات الرئيسية",
+    "settings": "الإعدادات"
+  },
+  "dashboard": {
+    "welcome": "مرحبا",
+    "assigned": "الاستثناءات المعينة",
+    "inProcess": "قيد المعالجة",
+    "closedByAuditee": "مغلق بواسطة المدقق عليه",
+    "closedByAuditor": "مغلق بواسطة المدقق"
+  },
+  "organisation": {
+    "title": "إدارة المنظمات",
+    "create": "إنشاء منظمة",
+    "orgCode": "رمز المنظمة",
+    "shortName": "الاسم المختصر",
+    "fullName": "الاسم الكامل",
+    "country": "البلد",
+    "state": "الولاية",
+    "city": "المدينة",
+    "currency": "عملة المعاملات",
+    "reportingCurrency": "عملة التقارير",
+    "primaryLanguage": "اللغة الأساسية",
+    "secondaryLanguage": "اللغة الثانوية",
+    "financialYear": "السنة المالية",
+    "workingDays": "أيام العمل",
+    "structureLevels": "مستويات الهيكل"
+  },
+  "exception": {
+    "title": "إدارة الاستثناءات",
+    "create": "إنشاء استثناء",
+    "exceptionId": "معرف الاستثناء",
+    "status": "الحالة",
+    "classification": "التصنيف",
+    "riskLevel": "مستوى المخاطر",
+    "assignedTo": "معين إلى",
+    "dueDate": "تاريخ الاستحقاق",
+    "notes": "ملاحظات المدقق",
+    "data": "بيانات الاستثناء",
+    "manual": "استثناء يدوي",
+    "auto": "استثناء تلقائي"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "view": "عرض",
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "loading": "جاري التحميل...",
+    "noData": "لا توجد بيانات",
+    "success": "نجح",
+    "error": "خطأ",
+    "confirm": "تأكيد",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "language": "اللغة"
+  }
+}
